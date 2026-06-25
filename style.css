@@ -1,0 +1,30 @@
+body {
+margin:0;
+font-family:Arial;
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:#ffe3e8;
+}
+
+.card {
+background:white;
+padding:30px;
+border-radius:20px;
+text-align:center;
+width:280px;
+box-shadow:0 10px 30px rgba(0,0,0,0.15);
+}
+
+button {
+padding:12px 16px;
+margin:8px;
+border:none;
+border-radius:12px;
+cursor:pointer;
+}
+
+#noBtn {
+position:relative;
+}
